@@ -5,9 +5,9 @@ DOMAIN,apple-relay.apple.com,PROXY
 DOMAIN,apple-relay.cloudflare.com,PROXY
 DOMAIN,apple-relay.fastly-edge.com,PROXY
 DOMAIN,cp4.cloudflare.com,PROXY
-DOMAIN-SUFFIX,smoot.apple.com,PROXY
-DOMAIN,guzzoni.apple.com,PROXY
 
+# DOMAIN-SUFFIX,smoot.apple.com,PROXY
+# DOMAIN,guzzoni.apple.com,PROXY
 # DOMAIN,mask-api.fe.apple-dns.net
 # DOMAIN,mask-api.icloud.com
 # DOMAIN-SUFFIX,apple-relay.apple.com
