@@ -5,11 +5,11 @@ DOMAIN,apple-relay.apple.com,AI
 DOMAIN,apple-relay.cloudflare.com,AI
 DOMAIN,apple-relay.fastly-edge.com,AI
 DOMAIN,cp4.cloudflare.com,AI
+DOMAIN-SUFFIX,smoot.apple.com,AI
+DOMAIN,guzzoni.apple.com,AI
 
-# DOMAIN,guzzoni.apple.com
 # DOMAIN,mask-api.fe.apple-dns.net
 # DOMAIN,mask-api.icloud.com
-# DOMAIN-SUFFIX,smoot.apple.com
 # DOMAIN-SUFFIX,apple-relay.apple.com
 # DIRECT,apple-relay.cloudflare.com
 # DOMAIN-SUFFIX,apple-relay.fastly-edge.com
