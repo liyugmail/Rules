@@ -1,12 +1,12 @@
 
 [Rule]
 
-DOMAIN,apple-relay.apple.com,AI
-DOMAIN,apple-relay.cloudflare.com,AI
-DOMAIN,apple-relay.fastly-edge.com,AI
-DOMAIN,cp4.cloudflare.com,AI
-DOMAIN-SUFFIX,smoot.apple.com,AI
-DOMAIN,guzzoni.apple.com,AI
+DOMAIN,apple-relay.apple.com,PROXY
+DOMAIN,apple-relay.cloudflare.com,PROXY
+DOMAIN,apple-relay.fastly-edge.com,PROXY
+DOMAIN,cp4.cloudflare.com,PROXY
+DOMAIN-SUFFIX,smoot.apple.com,PROXY
+DOMAIN,guzzoni.apple.com,PROXY
 
 # DOMAIN,mask-api.fe.apple-dns.net
 # DOMAIN,mask-api.icloud.com
