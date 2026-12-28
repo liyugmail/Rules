@@ -4,6 +4,7 @@
 DOMAIN,apple-relay.apple.com,PROXY
 DOMAIN,apple-relay.fastly-edge.com,PROXY
 DOMAIN,apple-relay.cloudflare.com,DIRECT
+DOMAIN-WILDCARD,gsp*-ssl.ls.apple.com,PROXY
 
 # DOMAIN,cp4.cloudflare.com,PROXY
 # DOMAIN-SUFFIX,smoot.apple.com,PROXY
